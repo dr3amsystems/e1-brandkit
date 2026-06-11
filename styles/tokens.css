@@ -1,0 +1,45 @@
+:root {
+  /* E1 Brand Colors */
+  --e1-black: #050509;
+  --e1-midnight: #1E1E34;
+  --e1-white: #FFFFFF;
+  --e1-luxe-purple: #7C3AED;
+  --e1-deep-purple: #4C1D95;
+  --e1-electric-blue: #2563FF;
+  --e1-cyan: #18C8FF;
+
+  /* UI Neutrals */
+  --e1-ink: #09090f;
+  --e1-panel: #111118;
+  --e1-panel-soft: rgba(255, 255, 255, 0.045);
+  --e1-border: rgba(255, 255, 255, 0.18);
+  --e1-border-strong: rgba(124, 58, 237, 0.55);
+  --e1-muted: #A7A7BA;
+  --e1-soft-text: #D7D7E6;
+
+  /* Gradients */
+  --e1-gradient: linear-gradient(90deg, var(--e1-electric-blue), var(--e1-luxe-purple), var(--e1-cyan));
+  --e1-purple-gradient: linear-gradient(135deg, var(--e1-luxe-purple), var(--e1-deep-purple));
+  --e1-glow-bg:
+    radial-gradient(circle at 8% 0%, rgba(124, 58, 237, 0.28), transparent 30%),
+    radial-gradient(circle at 88% 12%, rgba(37, 99, 255, 0.24), transparent 28%),
+    radial-gradient(circle at 75% 100%, rgba(24, 200, 255, 0.16), transparent 30%),
+    #050509;
+
+  /* Typography */
+  --e1-font-heading: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --e1-font-body: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Radius */
+  --e1-radius-sm: 12px;
+  --e1-radius-md: 18px;
+  --e1-radius-lg: 28px;
+  --e1-radius-pill: 999px;
+
+  /* Shadows */
+  --e1-shadow-glow: 0 0 35px rgba(124, 58, 237, 0.28), 0 0 65px rgba(37, 99, 255, 0.14);
+  --e1-shadow-soft: 0 18px 60px rgba(0, 0, 0, 0.45);
+
+  /* Motion */
+  --e1-transition: 180ms ease;
+}

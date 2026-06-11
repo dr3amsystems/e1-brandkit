@@ -1,0 +1,16 @@
+{
+  "name": "e1-ui-ux-brand-kit",
+  "version": "1.0.0",
+  "description": "E1 luxury AI travel UI/UX brand kit.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "e1",
+    "brand-kit",
+    "ui",
+    "ux",
+    "design-system"
+  ]
+}

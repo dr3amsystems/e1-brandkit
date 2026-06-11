@@ -1,0 +1,9 @@
+<svg width="640" height="320" viewBox="0 0 640 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="E1 logo">
+  
+  <path d="M190 72C144 124 144 196 190 248" stroke="#050509" stroke-width="10" stroke-linecap="round"/>
+  <path d="M450 72C496 124 496 196 450 248" stroke="#050509" stroke-width="10" stroke-linecap="round"/>
+  <path d="M270 118H364" stroke="#050509" stroke-width="12" stroke-linecap="round"/>
+  <path d="M270 160H340" stroke="#050509" stroke-width="12" stroke-linecap="round"/>
+  <path d="M270 202H364" stroke="#050509" stroke-width="12" stroke-linecap="round"/>
+  <path d="M388 112V208" stroke="#050509" stroke-width="12" stroke-linecap="round"/>
+</svg>
